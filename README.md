@@ -1,3 +1,5 @@
+GoLang Student Management API
+
 This project is a backend service built using Go (Golang) that provides a simple yet scalable RESTful API for managing student records. It is designed with clean architecture principles, efficient routing, and lightweight data persistence using SQLite.
 
 The main purpose of this application is to allow users or client applications to:
